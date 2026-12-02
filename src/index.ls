@@ -2,7 +2,7 @@ module.exports =
   pkg:
     name: 'delaunay', version: '0.0.1'
     # lite: 不帶 d3 的 base ( 見 @plotdb/chart utils )
-    extend: {name: "@makechart/base", path: "lite/index.html"}
+    extend: {name: "@makechart/base", version: "^0.2.2", path: "lite/index.html"}
     # d3-delaunay 的 UMD 已內含 delaunator, 不需要 d3 core
     dependencies: [
     * name: \d3-delaunay, version: "6.0.4", path: "dist/d3-delaunay.min.js", async: false
